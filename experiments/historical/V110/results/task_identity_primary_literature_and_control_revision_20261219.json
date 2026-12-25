@@ -1,0 +1,20 @@
+{
+  "recorded_utc": "2026-12-19T15:01:48.835833+00:00",
+  "UNFROZEN": true,
+  "no_neural_outcomes": true,
+  "no_gate_change_to_any_frozen_study": true,
+  "primary_sources": [
+    {
+      "url": "https://neural-mechanics.baulab.info/papers/todd-2023-function-vectors-2310.15213.pdf",
+      "sections_read": "2.1\u20132.3 and indexed Appendix B.2",
+      "finding": "Published FV sums outputs of causally selected attention heads; mean residual activation is a separate motivating baseline. Pooled residual contrast must not be called a faithful FV baseline."
+    },
+    {
+      "url": "https://arxiv.org/pdf/2310.15916",
+      "sections_read": "2.1\u20132.2",
+      "finding": "Task-vector work separates query-agnostic task representation from rule application; mean state replacement is related but our task cues/finetuning differ from its ICL protocol."
+    }
+  ],
+  "correction": "Rename pooled_function_vector to pooled_residual_contrast; add requested/opposite mean-task replacement. Full causal-head FV benchmark remains missing before a broad intervention comparison/novelty claim.",
+  "prior_data_source_sha256": "4fa6b92aa645bfe71d215818c8633e56112bf6b97e0ee551b26daa2725281ff1"
+}

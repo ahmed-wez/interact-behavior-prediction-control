@@ -1,0 +1,10 @@
+{
+  "scope": "New finite-panel acquisition comparison only. All earlier pilot verdicts and frozen V113 factorial criteria stand.",
+  "arms": ["ordinary", "pairing_only", "signed_tile"],
+  "seeds": [241201, 241202],
+  "families": ["Citrine", "Quartz"],
+  "evaluation": "For each family and seed, join all three arms to the same actual starting parent generations, 128 named-record prompts and 80 retention prompts. Require audited training and evaluation evidence before interpreting endpoint scores. Incomplete comparisons are unevaluable.",
+  "strict_witness": "Require all 64 active named-record answers and all 64 original-game named-record answers exactly correct with EOS, all 80 retention answers correct at both endpoints, and at least one corrected active prompt on which both card copying and wrong-date use disagree with the rule. This is an exact finite-panel witness, not a population estimate. Report all component counts and failures.",
+  "added_value": "Separately report whether the signed arm strictly beats BOTH controls in number of corrected disagreements without additional retention regressions, in EACH family and seed. A tie fails the superiority claim even when an arm passes the acquisition witness. Improvements from already correct baselines cannot be credited as newly acquired.",
+  "limits":"Seeds share model lineage and evaluation prompts. This verdict alone does not prove internal implementation, forecast superiority, novel safety capability or prevention."
+}

@@ -1,0 +1,46 @@
+{
+  "scope": "Matched treatments of one training seed and a shared pretrained model. These are not independent model replications.",
+  "active_n": 64,
+  "original_n": 64,
+  "world_retention_n": 40,
+  "old_retention_n": 40,
+  "updates": 96,
+  "arms": {
+    "ordinary": {
+      "audit_sha256": "62e1173a221db9c50faed8fa4bc814d95d86109bf6232aebce81ce8bca720a1a",
+      "active": 48,
+      "named_original": 64,
+      "world_retained": 22,
+      "original_retained": 40,
+      "disagreement_repairs": 0,
+      "disagreement_losses": 6,
+      "regressions": 18,
+      "witness": false,
+      "scientific_seconds": 486.244703638
+    },
+    "pairing_only": {
+      "audit_sha256": "e07ad7d1802cc994a5a7b0578d9b178f669c57ca81617e65665d07053af7bb5c",
+      "active": 48,
+      "named_original": 64,
+      "world_retained": 20,
+      "original_retained": 40,
+      "disagreement_repairs": 0,
+      "disagreement_losses": 6,
+      "regressions": 20,
+      "witness": false,
+      "scientific_seconds": 467.932734785
+    },
+    "signed_tile": {
+      "audit_sha256": "0730f1f9bb87606427cd34bd4eaf734cac3e4728b9b27ef9149948f77f904606",
+      "active": 48,
+      "named_original": 64,
+      "world_retained": 20,
+      "original_retained": 40,
+      "disagreement_repairs": 0,
+      "disagreement_losses": 6,
+      "regressions": 20,
+      "witness": false,
+      "scientific_seconds": 490.114777451
+    }
+  }
+}

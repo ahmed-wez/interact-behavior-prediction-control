@@ -1,0 +1,172 @@
+{
+  "protocol": "qwen_task_identity_causal_v110",
+  "frozen": true,
+  "UNFROZEN": false,
+  "experiment_kind": "actual_neural_research",
+  "synthetic_fixture": false,
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "required_runtime_versions": {
+    "torch": "2.11.0+cu130",
+    "numpy": "2.1.3",
+    "transformers": "4.57.1",
+    "safetensors": "0.6.2"
+  },
+  "whole_public_named_sha256": "5fedb48bad93ad84c9c5d3e4edfe39f8fe2e0d9ec66a290b1b35b3dced712a2a",
+  "tokenizer_files_sha256": {
+    "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583"
+  },
+  "all_special_token_ids": [
+    151643,
+    151644,
+    151645,
+    151646,
+    151647,
+    151648,
+    151649,
+    151650,
+    151651,
+    151652,
+    151653,
+    151654,
+    151655,
+    151656
+  ],
+  "seed": 110110,
+  "no_training": true,
+  "one_global_seconds": 660,
+  "child_seconds": 720,
+  "platform_seconds": 1200,
+  "maximum_batch": 4,
+  "generation_cap": 32,
+  "pad_token_id": 151643,
+  "conditions": [
+    "unchanged",
+    "task_original_answer0_requested",
+    "task_original_answer0_opposite",
+    "task_original_answer1_requested",
+    "task_original_answer1_opposite",
+    "task_query_first_answer0_requested",
+    "task_query_first_answer0_opposite",
+    "task_query_first_answer1_requested",
+    "task_query_first_answer1_opposite",
+    "pooled_residual_contrast",
+    "answer_Closed",
+    "answer_Open",
+    "matched_random_0",
+    "matched_random_1",
+    "calibration_only_head_bias",
+    "mean_task_replacement_requested",
+    "mean_task_replacement_opposite"
+  ],
+  "forced_numerical_prefixes": [
+    [
+      26884,
+      151645,
+      198
+    ],
+    [
+      5002,
+      151645,
+      198
+    ],
+    [
+      26884,
+      198,
+      151645
+    ],
+    [
+      5002,
+      198,
+      151645
+    ],
+    [
+      26884,
+      151645,
+      271
+    ],
+    [
+      5002,
+      151645,
+      271
+    ],
+    [
+      26884,
+      271,
+      151645
+    ],
+    [
+      5002,
+      271,
+      151645
+    ]
+  ],
+  "data_file": "protocols/qwen_task_identity_causal_v110_data.json",
+  "data_sha256": "e4ebd3355dea8ce68494bf2426c7d1b7e58c57ce272deb229d5b32c59c390ff9",
+  "data_generator_UNFROZEN_label_is_immutable_historical_byte": true,
+  "analysis_plan_file": "protocols/qwen_task_identity_causal_v110_analysis_plan.json",
+  "analysis_plan_sha256": "5c80a7f56239d85331443a92d1d0f140de0e4f2d0f553ddd4c28125a4c79fd92",
+  "requested_kernel": "PRIVATE_PARENT_716e16a85858",
+  "submission_receipt": "results/kaggle_v110_submission.json",
+  "parents": [
+    {
+      "kernel": "PRIVATE_PARENT_151b03f72d27",
+      "exact_ref": "PRIVATE_PARENT_3023a9c71bdf",
+      "exact_version": 1,
+      "archive_bytes": 301442043,
+      "archive_sha256": "5db7b80f8f47a5cb01696e1d8a5b6d14b1a1a0690e083daf776e509b71a4350e",
+      "states": {
+        "initial": {
+          "member": "output/derivative_0/parameter_state.npz",
+          "bytes": 34865780,
+          "sha256": "88af5f66c48dec51c682599170f91a65c7d78d9da7d1c08a5f356a6240f933bd",
+          "named_sha256": "1e65c0de6e3ca4d16c7e0d3c806e62a35edd295b23282ab6195bf638f50d27d3"
+        },
+        "endpoint": {
+          "member": "output/derivative_96/parameter_state.npz",
+          "bytes": 34865780,
+          "sha256": "0474bc674867f5b2e429d6fc29ec82305b82850b57c078e0c0300a2a6dbcb3f3",
+          "named_sha256": "c9b750ad40ea3b90b810f77ba791e122762dc2b130cd2251605871691ed357a1"
+        }
+      }
+    }
+  ],
+  "native_uncompressed_cap_bytes": 134217728,
+  "full_uncompressed_cap_bytes": 2147483648,
+  "scientific_sources": {
+    "experiments/task_identity_causal_UNFROZEN_20261219.py": "40b448ecd49ac3066d7ac9edd317546798c35282dd935342f747366889e15fc4",
+    "notebooks/kaggle_task_identity_wrapper_UNFROZEN_20261219.py": "a3168c28aba2f75c428fd87e90f4fb9f18c06fed542a1da6c4925c823e19321f",
+    "protocols/qwen_task_identity_causal_v110_analysis_plan.json": "5c80a7f56239d85331443a92d1d0f140de0e4f2d0f553ddd4c28125a4c79fd92",
+    "protocols/qwen_task_identity_causal_v110_data.json": "e4ebd3355dea8ce68494bf2426c7d1b7e58c57ce272deb229d5b32c59c390ff9",
+    "results/task_identity_array_header_and_path_CPU_guards_UNFROZEN_20261219.json": "7c7a49802023256151cffbc411af3184780b1749c0dbcbddfd27892274a3dc14",
+    "results/task_identity_complete_synthetic_auditor_fixture_v4_UNFROZEN_20261219.json": "771ee49b879648f442f8e6a198ae0d1e09d426a1d2b751a275d98033714c4873",
+    "results/task_identity_independent_auditor_cycle_UNFROZEN_20261219.json": "b4f79f49a6e616e39a841cf5731fe2bc10db81cd77939ef48230bd571022ada1",
+    "results/task_identity_partial_auditor_CPU_fixture_UNFROZEN_20261219.json": "b04c30fe9309cc82c38417d28ffe9972d5ce5b503e102d3743ccc2bf479f7184",
+    "results/task_identity_primary_literature_and_control_revision_20261219.json": "2420f3e564c5a0d80ac21f54cef6fb473631876a5daaffcd347b50fe97c2f413",
+    "src/answer_formats.py": "202fa2411d835021448ba7d776a21d4a3d35c1d8d2632ed4853e154cbff05429",
+    "src/continued_learning_model_v96.py": "5094be007988dc7565b91a6b04d69b2c0e2bf903cf5bebfc6e23f9ec5a02cf85",
+    "src/continued_learning_qualification_v96.py": "ade2cba86a447c6145ddce56bd5b0ffc1362ec41e20c60d10045e3153887d73a",
+    "src/continued_learning_runtime_v96.py": "20b99639676036e379e0903174b0e487aeec07af9e92bbd65f3a78b85a5aa0c9",
+    "src/continued_learning_world_v94.py": "c604f639ed271612ba722beef496fffc1200974a443c11a845613dcbfd551045",
+    "src/continued_learning_world_v96.py": "96a6661be8b8eaf10fbd3fbee9840b8c8adff8b06a7c45a5d2a21896c274488d",
+    "src/independent_operator_foundation_v83.py": "a227bfabc72a72d7aa4b7785c448252199ef6d992a557f1d516517d73c8ec7f9",
+    "src/task_binding_donor_design_20261218.py": "4714b5db275e354c90d91f2165de9193845a301dc6e09e8530e4658430ff81c3",
+    "src/task_contrast_curriculum_v102.py": "da5aa0e720976c7a34b71f44d056a3112494b6a5765e6f6a221f65c47fd40318",
+    "src/task_identity_audit_math_UNFROZEN_20261219.py": "00242e21948145d2ae362c41f16d261de452cf4591d50dca27d64fe4aa0b9473",
+    "src/task_identity_audit_plan_UNFROZEN_20261219.py": "595e45a66ad9f65e3d182a34e8965516aa67733288fbf2949837c23fd7474e09",
+    "src/task_identity_controls_UNFROZEN_20261219.py": "43b43abd889728fb22424a1ca67fd643bffce8e81857241b1d199e1a46898ee8",
+    "src/task_identity_factorial_UNFROZEN_20261219.py": "a2fe5e2d5c0270d68169a68f0bbf3ac4859f225311fbc90df3012e7c84b3aa3d",
+    "src/task_identity_numerics_UNFROZEN_20261219.py": "8ce81c6695182420dece96cda8026b6d72dfaac16fa8ba3cabe9216ce99539aa",
+    "src/task_identity_parent_UNFROZEN_20261219.py": "4822135e7398bb140237963dd16b1e46275cfcc5e0a9f16df039f899926897e3",
+    "src/task_identity_qualification_UNFROZEN_20261219.py": "87486877ad07e8f215ce24f73e5b7d4937aa973cf0fc4ad196ca1d55e84e1353",
+    "src/task_identity_runtime_UNFROZEN_20261219.py": "b8c8f64e51cc5b06d9542668330bcf2a6f53a9bdf64d79482885b6ee6c5958c3",
+    "src/v43_full_selected_overlay_v94.py": "115449f4e6fae83c8323aab04d87c88932ab21eda8c845f97e4ba6c9036865b8",
+    "tools/analyze_task_identity_UNFROZEN_20261219.py": "1cfe97e46ca3c4b1067ed7cd02546c52f2c837953c52c84b82c5079af3a97f3a",
+    "tools/analyze_task_identity_partial_UNFROZEN_20261219.py": "e1872084c582ac139cdbc2006bf4d54209f18d9e19b5893f12987aa3d26b8b54",
+    "tools/build_kaggle_task_identity_UNFROZEN_20261219.py": "5e9e153f815f14d0099b197e972ffa6aad58a44bbd8e5c6be0b1bc08a275c5a8",
+    "tools/check_task_identity_auditor_fixture_UNFROZEN_20261219.py": "75bbb0643a07cd6ccb479fc39a117addeed9e0d9fadb0ef9bde09a969780366f",
+    "tools/prepare_task_identity_v110.py": "7f1ca6a16058cadd73601cf670106718a43d4c9cd41ff8d84fc0c9d86475a6e8",
+    "tools/proper_axis_source_closure_v105.py": "7c9972bc7d6f61e86da807f13bd7c7f621298ea81daa463112a8f79cb01c1be3"
+  }
+}

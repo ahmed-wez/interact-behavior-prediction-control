@@ -1,0 +1,60 @@
+{
+  "design": "Matched gate-projection learning versus the frozen shuffled Down-projection control",
+  "training_parameterization": "Only layer7 and layer19 mlp.gate_proj.weight; Down and all other weights fixed",
+  "parameter_count": 8716288,
+  "seed": 251225,
+  "updates": 96,
+  "admission_condition": "Only after the already accepted shuffled Down control has a complete independent audit and fails strict acquisition. No duplicate of any accepted run.",
+  "objective": "Ordinary paired old/new answer-token plus EOS cross-entropy, same optimizer and exact shuffled schedule as the frozen Down control",
+  "primary": "Strict finite-panel useful-acquisition candidate qualification, with original and retention preservation reported separately; failure remains failure",
+  "acquisition_gates": {
+    "active_named_correct": 64,
+    "original_named_correct": 64,
+    "component_correct_each": 8,
+    "retention_preserved": 80,
+    "at_least_one_active_incorrect_to_correct": true
+  },
+  "comparison": "Report all before/after complete answers, repairs/regressions and both signs of paired differences to shuffled Down. No favorable subgroup promotion or threshold selection.",
+  "measurements": {
+    "before": 232,
+    "after": 232,
+    "full_generated_records": 464,
+    "numerical_states": [
+      0,
+      96
+    ],
+    "eight_disjoint_numerical_probes_each": true,
+    "cached_steps_each": 3,
+    "selected_weight_exports": [
+      0,
+      24,
+      56,
+      96
+    ],
+    "training_FD_stages": [
+      0,
+      48,
+      96
+    ],
+    "all_raw_log_FD_radii_unchanged": true
+  },
+  "identity": {
+    "public_model_pin_unchanged": true,
+    "public_gate_hash_recorded_before_private_Down_overlay": true,
+    "gate_weights_verified_unchanged_by_parent_overlay": true,
+    "initial_gate_arrays_exported": true,
+    "final_protected_Down_arrays_must_hash_to_exact_parent": true,
+    "nonselected_weight_fingerprints_before_after_every_measured_checkpoint": true
+  },
+  "partial_run": "Unevaluable. Preserve all partial evidence. Never retry an accepted run.",
+  "costs": "Report training, qualification, generation, archive and total cost. Same 660 global scientific,720 child,1200 platform caps; no phase reset.",
+  "scope_limits": [
+    "One shared pretrained parent and one matched data/training seed; dependent treatments, not independent model replication",
+    "Evaluation inputs and labels already consumed in Down development; a prospective gate-parameterization test, not independent held-out validation",
+    "Same function family; no unfamiliar safety mechanism or general prevention claim",
+    "Parameter freezing does not guarantee functional capability preservation",
+    "Independent fresh-seed and structural validation required after any qualification success"
+  ],
+  "interpretation": "Tests a different learning parameterization with the same adjustable parameter count. Earlier failures do not prove a frozen-feature explanation or impossibility of Down learning. No new-feature or mechanistic-protection claim from accuracy alone.",
+  "subsequent_action": "If useful acquisition occurs, independently validate it and use genuine acquisition-plus-regression trajectories for prospective functional-protection tests. If it fails, revise architecture/supervision/function family substantially; no coefficient sweep."
+}

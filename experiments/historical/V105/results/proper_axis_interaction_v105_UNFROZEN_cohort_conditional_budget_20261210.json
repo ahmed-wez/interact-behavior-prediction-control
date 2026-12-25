@@ -1,0 +1,194 @@
+{
+  "recorded_utc": "2026-12-10T15:47:30.435740+00:00",
+  "UNFROZEN": true,
+  "archived_empirical_source": "results/raw/qwen_task_role_reversion_v104_kaggle_v1/native_records.zip",
+  "archived_empirical_source_sha256": "2b2697423e741dcbab0be7320b29134dbfb693ab5a6f4c1baba19b4bc8e30f47",
+  "empirical_anchor": {
+    "numerical_reference_seconds": 3.9679413579999903,
+    "numerical_reference_calls": 66,
+    "generation_256_batch32_two_token_seconds": 7.28437487399998,
+    "public_loading_seconds": 46.388102223000004,
+    "one_parent_extraction_seconds": 5.9076291079999805,
+    "whole_public_hash_seconds": 5.835433100000046
+  },
+  "cohorts": {
+    "1": {
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "counts": {
+        "value_states": 9,
+        "JVP_anchor_directions": 12,
+        "conditional_two_token_value_batches": 216,
+        "conditional_two_token_JVP_batches": 288,
+        "numerical_state_calls": 1885,
+        "base_FD_calls": 84,
+        "base_JVP_calls": 14,
+        "cross_JVP_calls": 4,
+        "reverse_checks": 4,
+        "geometry_calls": 90,
+        "proper_generation_calls_if_two_tokens": 80,
+        "actual_calls_if_two_tokens": 32
+      },
+      "assumed_batch8_full_prefill_seconds": 0.22763671481249936,
+      "UNMEASURED_JVP_and_reverse_factor": 3.0,
+      "conditional_phase_seconds": {
+        "public_load": 46.388102223000004,
+        "seven_parent_IO": 41.353403755999864,
+        "numerical_states": 113.32680999742396,
+        "base_FD": 19.121484044249947,
+        "AD_checks": 15.024023177624958,
+        "full_geometry_90_prefills": 20.487304333124943,
+        "forecasts": 245.84765199749933,
+        "proper_and_actual_generations": 12.747656029499964,
+        "public_hash": 5.835433100000046,
+        "extra_source_geometry_CPU_JSON_IO_reserve": 65.0
+      },
+      "conditional_seconds": 585.1318686584231,
+      "per_job_global_cap": 660,
+      "source_counts_not_runtime_guarantee": true
+    },
+    "2": {
+      "pairs": [
+        [
+          1,
+          4
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "counts": {
+        "value_states": 9,
+        "JVP_anchor_directions": 12,
+        "conditional_two_token_value_batches": 216,
+        "conditional_two_token_JVP_batches": 288,
+        "numerical_state_calls": 1885,
+        "base_FD_calls": 84,
+        "base_JVP_calls": 14,
+        "cross_JVP_calls": 4,
+        "reverse_checks": 4,
+        "geometry_calls": 90,
+        "proper_generation_calls_if_two_tokens": 80,
+        "actual_calls_if_two_tokens": 32
+      },
+      "assumed_batch8_full_prefill_seconds": 0.22763671481249936,
+      "UNMEASURED_JVP_and_reverse_factor": 3.0,
+      "conditional_phase_seconds": {
+        "public_load": 46.388102223000004,
+        "seven_parent_IO": 41.353403755999864,
+        "numerical_states": 113.32680999742396,
+        "base_FD": 19.121484044249947,
+        "AD_checks": 15.024023177624958,
+        "full_geometry_90_prefills": 20.487304333124943,
+        "forecasts": 245.84765199749933,
+        "proper_and_actual_generations": 12.747656029499964,
+        "public_hash": 5.835433100000046,
+        "extra_source_geometry_CPU_JSON_IO_reserve": 65.0
+      },
+      "conditional_seconds": 585.1318686584231,
+      "per_job_global_cap": 660,
+      "source_counts_not_runtime_guarantee": true
+    },
+    "3": {
+      "pairs": [
+        [
+          2,
+          5
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "counts": {
+        "value_states": 9,
+        "JVP_anchor_directions": 12,
+        "conditional_two_token_value_batches": 216,
+        "conditional_two_token_JVP_batches": 288,
+        "numerical_state_calls": 1885,
+        "base_FD_calls": 84,
+        "base_JVP_calls": 14,
+        "cross_JVP_calls": 4,
+        "reverse_checks": 4,
+        "geometry_calls": 90,
+        "proper_generation_calls_if_two_tokens": 80,
+        "actual_calls_if_two_tokens": 32
+      },
+      "assumed_batch8_full_prefill_seconds": 0.22763671481249936,
+      "UNMEASURED_JVP_and_reverse_factor": 3.0,
+      "conditional_phase_seconds": {
+        "public_load": 46.388102223000004,
+        "seven_parent_IO": 41.353403755999864,
+        "numerical_states": 113.32680999742396,
+        "base_FD": 19.121484044249947,
+        "AD_checks": 15.024023177624958,
+        "full_geometry_90_prefills": 20.487304333124943,
+        "forecasts": 245.84765199749933,
+        "proper_and_actual_generations": 12.747656029499964,
+        "public_hash": 5.835433100000046,
+        "extra_source_geometry_CPU_JSON_IO_reserve": 65.0
+      },
+      "conditional_seconds": 585.1318686584231,
+      "per_job_global_cap": 660,
+      "source_counts_not_runtime_guarantee": true
+    },
+    "4": {
+      "pairs": [
+        [
+          0,
+          6
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "counts": {
+        "value_states": 9,
+        "JVP_anchor_directions": 12,
+        "conditional_two_token_value_batches": 216,
+        "conditional_two_token_JVP_batches": 288,
+        "numerical_state_calls": 1885,
+        "base_FD_calls": 84,
+        "base_JVP_calls": 14,
+        "cross_JVP_calls": 4,
+        "reverse_checks": 4,
+        "geometry_calls": 90,
+        "proper_generation_calls_if_two_tokens": 80,
+        "actual_calls_if_two_tokens": 32
+      },
+      "assumed_batch8_full_prefill_seconds": 0.22763671481249936,
+      "UNMEASURED_JVP_and_reverse_factor": 3.0,
+      "conditional_phase_seconds": {
+        "public_load": 46.388102223000004,
+        "seven_parent_IO": 41.353403755999864,
+        "numerical_states": 113.32680999742396,
+        "base_FD": 19.121484044249947,
+        "AD_checks": 15.024023177624958,
+        "full_geometry_90_prefills": 20.487304333124943,
+        "forecasts": 245.84765199749933,
+        "proper_and_actual_generations": 12.747656029499964,
+        "public_hash": 5.835433100000046,
+        "extra_source_geometry_CPU_JSON_IO_reserve": 65.0
+      },
+      "conditional_seconds": 585.1318686584231,
+      "per_job_global_cap": 660,
+      "source_counts_not_runtime_guarantee": true
+    }
+  },
+  "study_all8pairs64inputs5methods_preserved": true,
+  "all_four_cohorts_required_no_failed_cohort_drop": true,
+  "neural_forward_mode_factor_NOT_measured_in_this_runtime": true,
+  "remote_first_numerics_can_fail": true,
+  "reason_not_runtime_guarantee": "Different implementation and batch shape; two-token termination unproven; cap32 paths can greatly exceed this count. Every job hard-stops once at global660; child720/platform1200. No extra job retries/resumption or budget extension after outcomes.",
+  "readiness": "Conditional feasibility only. Still need worst-case artifact byte/peak-memory bound, auditor fixtures, source closure/carrier/release and freeze plus all fresh allocation guards."
+}

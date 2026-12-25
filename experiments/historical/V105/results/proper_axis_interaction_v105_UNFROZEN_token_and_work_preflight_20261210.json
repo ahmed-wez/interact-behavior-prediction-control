@@ -1,0 +1,32 @@
+{
+  "observed_utc": "2026-12-10T15:41:27.772480+00:00",
+  "passed": true,
+  "UNFROZEN": true,
+  "data_sha256": "06b84d8c24e4fd446f40e968fb37c1b916949fca8ccb3da18d1d669607f0fa13",
+  "input_ids_sha256": "326efc7c2d9e74b0a78d30e88a03a0753b110eefcaef6fab0d1ea71787b37a11",
+  "target_ids_sha256": "54867fa97aebeba98c2a915fa18063c688ae3dee62541b4b4403eba3058e6ad3",
+  "tokenizer_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+  "prompt_token_min": 82,
+  "prompt_token_max": 95,
+  "all120_unique_token_prompts": true,
+  "all_targets_exactly_answer_plus_EOS": true,
+  "no_neural_model_load_or_calls": true,
+  "conditional_primitive_counts": {
+    "distinct_value_states": 29,
+    "distinct_JVP_anchor_directions": 46,
+    "canonical_two_token_max_prefixes_per_prompt": 3,
+    "confirmation_chunks": 8,
+    "conditional_canonical2_value_batches": 696,
+    "conditional_canonical2_JVP_batches": 1104,
+    "numerical_state_forward_calls": 1885,
+    "base_FD_forward_calls": 84,
+    "base_JVP_calls": 14,
+    "cross_JVP_calls": 16,
+    "reverse_check_calls": 16,
+    "full_generation_answers": 4032,
+    "full_logit_geometry_array_bytes": 437575680,
+    "maximum_generation_cap": 32
+  },
+  "runtime_budget_validated": false,
+  "reason": "Primitive counts only; new full-prefix forward-mode runtime has not been measured. Need empirical conditional cost/artifact validation before source freeze or allocation. Cap32 worst case may be much larger; no assumed successful EOS shortening."
+}

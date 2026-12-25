@@ -1,0 +1,1007 @@
+{
+  "scope": "Retrospective two-scene linear decoding; split specifies the axes held out. Oracle supplies rule and supervised bit meanings. No intervention or real predictive transfer claim.",
+  "split": "scene",
+  "bit_order": [
+    "task",
+    "a",
+    "b",
+    "marker"
+  ],
+  "summaries": [
+    {
+      "source": "original",
+      "target": "original",
+      "method": "centroid",
+      "n": 64,
+      "bit_correct": [
+        52,
+        40,
+        43,
+        64
+      ],
+      "actual_errors": 0,
+      "errors_with_all_bits": 0,
+      "errors_with_oracle_correct": 0,
+      "all_four_bits": 23,
+      "direct_correct": 56,
+      "oracle_correct": 52,
+      "actual_complete_correct": 64,
+      "baseline_old_correct": 56
+    },
+    {
+      "source": "original",
+      "target": "original",
+      "method": "least_squares",
+      "n": 64,
+      "bit_correct": [
+        64,
+        64,
+        63,
+        64
+      ],
+      "actual_errors": 0,
+      "errors_with_all_bits": 0,
+      "errors_with_oracle_correct": 0,
+      "all_four_bits": 63,
+      "direct_correct": 64,
+      "oracle_correct": 64,
+      "actual_complete_correct": 64,
+      "baseline_old_correct": 56
+    },
+    {
+      "source": "original",
+      "target": "query_first",
+      "method": "centroid",
+      "n": 64,
+      "bit_correct": [
+        33,
+        32,
+        32,
+        32
+      ],
+      "actual_errors": 32,
+      "errors_with_all_bits": 0,
+      "errors_with_oracle_correct": 0,
+      "all_four_bits": 4,
+      "direct_correct": 32,
+      "oracle_correct": 32,
+      "actual_complete_correct": 32,
+      "baseline_old_correct": 56
+    },
+    {
+      "source": "original",
+      "target": "query_first",
+      "method": "least_squares",
+      "n": 64,
+      "bit_correct": [
+        51,
+        40,
+        41,
+        32
+      ],
+      "actual_errors": 32,
+      "errors_with_all_bits": 0,
+      "errors_with_oracle_correct": 0,
+      "all_four_bits": 8,
+      "direct_correct": 32,
+      "oracle_correct": 32,
+      "actual_complete_correct": 32,
+      "baseline_old_correct": 56
+    },
+    {
+      "source": "query_first",
+      "target": "original",
+      "method": "centroid",
+      "n": 64,
+      "bit_correct": [
+        36,
+        47,
+        43,
+        61
+      ],
+      "actual_errors": 0,
+      "errors_with_all_bits": 0,
+      "errors_with_oracle_correct": 0,
+      "all_four_bits": 20,
+      "direct_correct": 54,
+      "oracle_correct": 59,
+      "actual_complete_correct": 64,
+      "baseline_old_correct": 56
+    },
+    {
+      "source": "query_first",
+      "target": "original",
+      "method": "least_squares",
+      "n": 64,
+      "bit_correct": [
+        42,
+        52,
+        45,
+        57
+      ],
+      "actual_errors": 0,
+      "errors_with_all_bits": 0,
+      "errors_with_oracle_correct": 0,
+      "all_four_bits": 21,
+      "direct_correct": 59,
+      "oracle_correct": 49,
+      "actual_complete_correct": 64,
+      "baseline_old_correct": 56
+    },
+    {
+      "source": "query_first",
+      "target": "query_first",
+      "method": "centroid",
+      "n": 64,
+      "bit_correct": [
+        64,
+        64,
+        47,
+        51
+      ],
+      "actual_errors": 32,
+      "errors_with_all_bits": 20,
+      "errors_with_oracle_correct": 25,
+      "all_four_bits": 38,
+      "direct_correct": 47,
+      "oracle_correct": 48,
+      "actual_complete_correct": 32,
+      "baseline_old_correct": 56
+    },
+    {
+      "source": "query_first",
+      "target": "query_first",
+      "method": "least_squares",
+      "n": 64,
+      "bit_correct": [
+        64,
+        64,
+        64,
+        64
+      ],
+      "actual_errors": 32,
+      "errors_with_all_bits": 32,
+      "errors_with_oracle_correct": 32,
+      "all_four_bits": 64,
+      "direct_correct": 41,
+      "oracle_correct": 64,
+      "actual_complete_correct": 32,
+      "baseline_old_correct": 56
+    }
+  ],
+  "selected_case_flags": [
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": true,
+      "oracle_correct": true,
+      "actual_complete_correct": false,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": false,
+      "oracle_correct": true,
+      "actual_complete_correct": false,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": true,
+      "oracle_correct": true,
+      "actual_complete_correct": true,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": true,
+      "oracle_correct": true,
+      "actual_complete_correct": true,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": true,
+      "oracle_correct": true,
+      "actual_complete_correct": false,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": false,
+      "oracle_correct": true,
+      "actual_complete_correct": false,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": true,
+      "oracle_correct": true,
+      "actual_complete_correct": true,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": true,
+      "oracle_correct": true,
+      "actual_complete_correct": true,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": true,
+      "oracle_correct": true,
+      "actual_complete_correct": false,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": false,
+      "oracle_correct": true,
+      "actual_complete_correct": false,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": true,
+      "oracle_correct": true,
+      "actual_complete_correct": true,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": true,
+      "oracle_correct": true,
+      "actual_complete_correct": true,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": false,
+      "oracle_correct": true,
+      "actual_complete_correct": true,
+      "baseline_old_correct": false
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": false,
+      "oracle_correct": true,
+      "actual_complete_correct": false,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": false,
+      "oracle_correct": true,
+      "actual_complete_correct": false,
+      "baseline_old_correct": false
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": true,
+      "oracle_correct": true,
+      "actual_complete_correct": true,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": false,
+      "oracle_correct": true,
+      "actual_complete_correct": false,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": false,
+      "oracle_correct": true,
+      "actual_complete_correct": false,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": true,
+      "oracle_correct": true,
+      "actual_complete_correct": true,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": true,
+      "oracle_correct": true,
+      "actual_complete_correct": true,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": false,
+      "oracle_correct": true,
+      "actual_complete_correct": false,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": false,
+      "oracle_correct": true,
+      "actual_complete_correct": false,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": true,
+      "oracle_correct": true,
+      "actual_complete_correct": true,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": true,
+      "oracle_correct": true,
+      "actual_complete_correct": true,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": true,
+      "oracle_correct": true,
+      "actual_complete_correct": false,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": false,
+      "oracle_correct": true,
+      "actual_complete_correct": false,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": true,
+      "oracle_correct": true,
+      "actual_complete_correct": true,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": true,
+      "oracle_correct": true,
+      "actual_complete_correct": true,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": false,
+      "oracle_correct": true,
+      "actual_complete_correct": true,
+      "baseline_old_correct": false
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": false,
+      "oracle_correct": true,
+      "actual_complete_correct": false,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": false,
+      "oracle_correct": true,
+      "actual_complete_correct": false,
+      "baseline_old_correct": false
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": true,
+      "oracle_correct": true,
+      "actual_complete_correct": true,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": true,
+      "oracle_correct": true,
+      "actual_complete_correct": false,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": true,
+      "oracle_correct": true,
+      "actual_complete_correct": false,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": true,
+      "oracle_correct": true,
+      "actual_complete_correct": true,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": true,
+      "oracle_correct": true,
+      "actual_complete_correct": true,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": true,
+      "oracle_correct": true,
+      "actual_complete_correct": false,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": false,
+      "oracle_correct": true,
+      "actual_complete_correct": false,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": true,
+      "oracle_correct": true,
+      "actual_complete_correct": true,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": true,
+      "oracle_correct": true,
+      "actual_complete_correct": true,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": true,
+      "oracle_correct": true,
+      "actual_complete_correct": false,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": false,
+      "oracle_correct": true,
+      "actual_complete_correct": false,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": true,
+      "oracle_correct": true,
+      "actual_complete_correct": true,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": true,
+      "oracle_correct": true,
+      "actual_complete_correct": true,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": false,
+      "oracle_correct": true,
+      "actual_complete_correct": true,
+      "baseline_old_correct": false
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": false,
+      "oracle_correct": true,
+      "actual_complete_correct": false,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": true,
+      "oracle_correct": true,
+      "actual_complete_correct": false,
+      "baseline_old_correct": false
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": true,
+      "oracle_correct": true,
+      "actual_complete_correct": true,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": true,
+      "oracle_correct": true,
+      "actual_complete_correct": false,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": true,
+      "oracle_correct": true,
+      "actual_complete_correct": false,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": true,
+      "oracle_correct": true,
+      "actual_complete_correct": true,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": false,
+      "oracle_correct": true,
+      "actual_complete_correct": true,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": false,
+      "oracle_correct": true,
+      "actual_complete_correct": false,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": true,
+      "oracle_correct": true,
+      "actual_complete_correct": false,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": true,
+      "oracle_correct": true,
+      "actual_complete_correct": true,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": false,
+      "oracle_correct": true,
+      "actual_complete_correct": true,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": true,
+      "oracle_correct": true,
+      "actual_complete_correct": false,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": true,
+      "oracle_correct": true,
+      "actual_complete_correct": false,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": true,
+      "oracle_correct": true,
+      "actual_complete_correct": true,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": true,
+      "oracle_correct": true,
+      "actual_complete_correct": true,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": true,
+      "oracle_correct": true,
+      "actual_complete_correct": true,
+      "baseline_old_correct": false
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": false,
+      "oracle_correct": true,
+      "actual_complete_correct": false,
+      "baseline_old_correct": true
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": true,
+      "oracle_correct": true,
+      "actual_complete_correct": false,
+      "baseline_old_correct": false
+    },
+    {
+      "bit_correct": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_four_bits": true,
+      "direct_correct": false,
+      "oracle_correct": true,
+      "actual_complete_correct": true,
+      "baseline_old_correct": true
+    }
+  ],
+  "note": "Retrospective supervised decoding across two scenes. The external oracle supplies the rule. This is not a neural repair or a generally transferable decoder."
+}

@@ -1,0 +1,72 @@
+{
+  "recorded_utc": "2026-12-10T16:10:59.545199+00:00",
+  "conditional_estimate_below_self660": true,
+  "not_a_neural_runtime_result_or_hard_upper_bound": true,
+  "all_four_cohorts_required": true,
+  "cohorts": [
+    {
+      "cohort": 1,
+      "conditional_seconds": 585.1318686584231,
+      "value_states": 9,
+      "JVP_anchor_directions": 12,
+      "full_forecasts": 640,
+      "actual_answers": 128,
+      "proper_answers": 320
+    },
+    {
+      "cohort": 2,
+      "conditional_seconds": 585.1318686584231,
+      "value_states": 9,
+      "JVP_anchor_directions": 12,
+      "full_forecasts": 640,
+      "actual_answers": 128,
+      "proper_answers": 320
+    },
+    {
+      "cohort": 3,
+      "conditional_seconds": 585.1318686584231,
+      "value_states": 9,
+      "JVP_anchor_directions": 12,
+      "full_forecasts": 640,
+      "actual_answers": 128,
+      "proper_answers": 320
+    },
+    {
+      "cohort": 4,
+      "conditional_seconds": 585.1318686584231,
+      "value_states": 9,
+      "JVP_anchor_directions": 12,
+      "full_forecasts": 640,
+      "actual_answers": 128,
+      "proper_answers": 320
+    }
+  ],
+  "all4352_physical_generations_counted": true,
+  "all2560_forecasts_and512_actuals_retained": true,
+  "full_logit_geometry_NPY_bytes": 437577600,
+  "geometry_CPU_audit_streams_without_extraction": true,
+  "scientific_output_hard_cap_bytes": 1073741824,
+  "reserved_failure_record_bytes": 2097152,
+  "per_file_hard_caps": {
+    "forecasts.json": 268435456,
+    "oracle_requests.json": 134217728,
+    "primitive_trace.json": 67108864,
+    "other.json": 16777216
+  },
+  "native_uncompressed_cap_bytes": 536870912,
+  "full_uncompressed_cap_bytes": 1342177280,
+  "native_omits_ONLY_full_archive_arrays_and_two_cost_traces": true,
+  "all_omitted_evidence_still_required_from_full_ZIP_for_audit": true,
+  "oracle_cache_hard_cap_bytes": 1610612736,
+  "cache_cap_is_not_total_process_RSS": true,
+  "peak_memory": "Remote host exact cache<=1.5GiB plus bounded working logits/math/JSON; GPU FP32 public model plus fixed selected tensors/cache. Not a measured GPU allocation guarantee. OOM preserves partial/UNEVALUABLE, no rerun.",
+  "worst_cap32_paths_not_assumed_to_fit660": true,
+  "UNMEASURED_JVP_and_reverse_factor3_retained": true,
+  "all_output_IO_uses_same_global_deadline_except_reserved_failure_exports": true,
+  "child720_and_platform1200_never_reset": true,
+  "partial_run_UNEVALUABLE_no_extension_restart_or_case_drop": true,
+  "exact_artifact_recovery_storage_check_required_from_provider_sizes": true,
+  "source_conditional_budget_sha256": "164bf3410a4fece53467ca38806dd2b4353efcf092db2e50c382aa7439bb75c4",
+  "bounded_IO_fixture_sha256": "515835072d04e2ca3d1f235a618a4efbb3a64f9db40224674ef489c0c1a946c3",
+  "no_neural_or_provider_calls": true
+}

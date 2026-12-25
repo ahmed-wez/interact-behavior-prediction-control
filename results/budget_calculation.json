@@ -1,0 +1,106 @@
+{
+  "currency": "USD",
+  "pricing_checked": "2026-12-25",
+  "requested_usd": 45.0,
+  "base_cost_usd": 36.389952,
+  "contingency_usd": 8.610048,
+  "contingency_percent": 23.660509362584484,
+  "items": [
+    {
+      "item": "T4 GPU backstop",
+      "quantity": 32.0,
+      "unit": "GPU hour",
+      "unit_rate_usd": 0.35,
+      "cost_usd": 11.2
+    },
+    {
+      "item": "4 vCPU, 15 GiB VM",
+      "quantity": 48.0,
+      "unit": "VM hour",
+      "unit_rate_usd": 0.189999,
+      "cost_usd": 9.119952
+    },
+    {
+      "item": "Temporary standard disk",
+      "quantity": 100.0,
+      "unit": "GB month",
+      "unit_rate_usd": 0.04,
+      "cost_usd": 4.0
+    },
+    {
+      "item": "Evidence object storage",
+      "quantity": 300.0,
+      "unit": "GB month",
+      "unit_rate_usd": 0.02,
+      "cost_usd": 6.0
+    },
+    {
+      "item": "Evidence downloads",
+      "quantity": 50.0,
+      "unit": "GB",
+      "unit_rate_usd": 0.12,
+      "cost_usd": 6.0
+    },
+    {
+      "item": "10,000 object writes/listings",
+      "quantity": 10.0,
+      "unit": "1,000 operations",
+      "unit_rate_usd": 0.005,
+      "cost_usd": 0.05
+    },
+    {
+      "item": "50,000 object reads",
+      "quantity": 50.0,
+      "unit": "1,000 operations",
+      "unit_rate_usd": 0.0004,
+      "cost_usd": 0.02
+    }
+  ],
+  "milestones": [
+    {
+      "name": "Acquisition qualification",
+      "jobs": 24,
+      "design": "3 computational families x 4 data/training seeds x 2 learning parameterizations",
+      "maximum_minutes_each": 20
+    },
+    {
+      "name": "Prospective composition tests",
+      "jobs": 24,
+      "design": "6 frozen operator-pair/structure comparisons x 4 independent data/training streams",
+      "maximum_minutes_each": 20,
+      "conditional_on": "Genuine independently qualified computations"
+    },
+    {
+      "name": "Capability-preserving prevention pilot",
+      "jobs": 48,
+      "design": "3 task families x 4 streams x 4 matched learning/control arms",
+      "maximum_minutes_each": 20,
+      "conditional_on": "Ordinary learning acquires a useful computation and produces genuine regressions"
+    }
+  ],
+  "GPU_hours_calculation": "(24 + 24 + 48) x 20 / 60 = 32. These are maximum run-equivalent budgets, not a requirement to run uninformative jobs.",
+  "VM_hours_calculation": "32 GPU-attached hours + 16 CPU-only archive/audit hours = 48. VM CPU/RAM are not counted twice.",
+  "runtime_basis": "The three matched 96-update runs used 467.93-490.11 scientific seconds. The curriculum used 629.38 seconds. The existing platform cap is 1200 seconds, which is used as the per-job budget ceiling.",
+  "storage_basis": "Up to 100 GB of reviewed evidence retained for 3 months. A separate 100 GB temporary working disk is budgeted for 1 month and is removed only after verified transfer.",
+  "API_requests": 0,
+  "paid_model_judges": 0,
+  "salaries_usd": 0,
+  "equipment_usd": 0,
+  "already_secured_cash": "Unknown. No project-specific grant record was identified in the reviewed evidence. Deduct any confirmed unspent award or cloud credit before applying.",
+  "historical_paid_spend": "Reviewed runs were admitted under free-only guards. No lifetime billing ledger was available. Do not infer that all historical project costs were zero.",
+  "free_resources": "Use existing authorized Kaggle/Colab resources first. This paid estimate is a backstop ceiling, not additional compute on top of free quota. Free execution reduces expenditure and leaves funds unspent.",
+  "current_execution_authorization": "No paid resource has been started or purchased. Funded execution requires separate authorization and provider quota.",
+  "assumptions": [
+    "A single T4 with sufficient host RAM must pass the numerical, runtime and archive qualification again on the funded host.",
+    "On-demand list rates, no assumed introductory credits, commitments or spot discounts.",
+    "Prices and availability vary by region. The calculation uses US-region examples and USD.",
+    "Taxes, exchange-rate changes and limited failed qualification are covered only up to the stated contingency. Stop or revise scope before exceeding the award.",
+    "Later stages are conditional. If acquisition fails, preserve the negative result and do not spend the remaining allocation on invalid composition or prevention claims."
+  ],
+  "price_sources": {
+    "GPU": "https://cloud.google.com/products/compute/gpus-pricing?hl=en",
+    "CPU_RAM": "https://cloud.google.com/products/compute/resources/pricing",
+    "disk": "https://cloud.google.com/products/block-storage",
+    "storage_egress_operations": "https://cloud.google.com/storage/pricing-examples"
+  }
+}

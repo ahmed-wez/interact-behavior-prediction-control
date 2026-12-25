@@ -1,0 +1,31 @@
+{
+  "scope": "One paired seed and shared pretrained parent. Same weighted tiles, labels, optimizer and update count. Five repeated layouts per underlying retention configuration.",
+  "arms": {
+    "curriculum": {
+      "active": 36,
+      "original": 64,
+      "world_retained": 35,
+      "old_game_retained": 40,
+      "regressions": 5,
+      "candidate": false,
+      "scientific_seconds": 629.377848534
+    },
+    "shuffled": {
+      "active": 36,
+      "original": 64,
+      "world_retained": 20,
+      "old_game_retained": 25,
+      "regressions": 35,
+      "candidate": false,
+      "scientific_seconds": 629.335671994
+    }
+  },
+  "identical_starting_answers": 232,
+  "identical_final_named_answers": 128,
+  "distinct_retention_configurations_failed": {
+    "curriculum": 1,
+    "shuffled": 7
+  },
+  "primary_order_advantage": false,
+  "interpretation": "Changing training order changed collateral retention damage without acquiring the intended rule. This does not satisfy the frozen active-accuracy advantage or demonstrate prevention during meaningful new learning."
+}

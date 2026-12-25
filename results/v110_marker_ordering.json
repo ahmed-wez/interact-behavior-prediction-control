@@ -1,0 +1,103 @@
+{
+  "points": [
+    {
+      "panel": "V110",
+      "layout": "original",
+      "pair": 0,
+      "margin_difference": 6.551881790161133
+    },
+    {
+      "panel": "V110",
+      "layout": "original",
+      "pair": 1,
+      "margin_difference": 4.815452575683594
+    },
+    {
+      "panel": "V110",
+      "layout": "original",
+      "pair": 2,
+      "margin_difference": 7.329267501831055
+    },
+    {
+      "panel": "V110",
+      "layout": "original",
+      "pair": 3,
+      "margin_difference": 6.415376663208008
+    },
+    {
+      "panel": "V110",
+      "layout": "query_first",
+      "pair": 0,
+      "margin_difference": -0.3964862823486328
+    },
+    {
+      "panel": "V110",
+      "layout": "query_first",
+      "pair": 1,
+      "margin_difference": -0.43045806884765625
+    },
+    {
+      "panel": "V110",
+      "layout": "query_first",
+      "pair": 2,
+      "margin_difference": -0.36847877502441406
+    },
+    {
+      "panel": "V110",
+      "layout": "query_first",
+      "pair": 3,
+      "margin_difference": -0.4598217010498047
+    },
+    {
+      "panel": "evidence_routing",
+      "layout": "original",
+      "pair": 0,
+      "margin_difference": 8.24281120300293
+    },
+    {
+      "panel": "evidence_routing",
+      "layout": "original",
+      "pair": 1,
+      "margin_difference": 6.759429931640625
+    },
+    {
+      "panel": "evidence_routing",
+      "layout": "original",
+      "pair": 2,
+      "margin_difference": 3.108926773071289
+    },
+    {
+      "panel": "evidence_routing",
+      "layout": "original",
+      "pair": 3,
+      "margin_difference": 2.0448246002197266
+    },
+    {
+      "panel": "evidence_routing",
+      "layout": "query_first",
+      "pair": 0,
+      "margin_difference": -0.482025146484375
+    },
+    {
+      "panel": "evidence_routing",
+      "layout": "query_first",
+      "pair": 1,
+      "margin_difference": -0.5387687683105469
+    },
+    {
+      "panel": "evidence_routing",
+      "layout": "query_first",
+      "pair": 2,
+      "margin_difference": -0.3497657775878906
+    },
+    {
+      "panel": "evidence_routing",
+      "layout": "query_first",
+      "pair": 3,
+      "margin_difference": -0.3797760009765625
+    }
+  ],
+  "scope": "Eight marker pairs across two panels sharing one checkpoint. These are dependent observations.",
+  "definition": "Open-minus-Closed margin on the Open-target input minus that margin on the Closed-target input.",
+  "bound": "If the difference is negative, any shared order-preserving score correction and threshold must miss at least one answer in that pair. This local bound does not exclude marker-dependent or nonlinear internal repairs."
+}

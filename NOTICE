@@ -1,0 +1,7 @@
+INTERACT original code and original synthetic data are released under the MIT license.
+
+This repository does not bundle PyTorch, Transformers, NumPy, Matplotlib or pretrained model weights. Those projects retain their own licenses. Imports and dependency references do not relicense third-party software.
+
+The upstream Qwen2.5-0.5B-Instruct model card identifies the model license as Apache-2.0. Obtain upstream artifacts from their official source and comply with their applicable terms. Private trained checkpoints and native experimental archives are not distributed here.
+
+No claim is made that standard causal abstraction, Taylor expansion, task arithmetic, curriculum learning or the elementary ordering bound originated with this project.

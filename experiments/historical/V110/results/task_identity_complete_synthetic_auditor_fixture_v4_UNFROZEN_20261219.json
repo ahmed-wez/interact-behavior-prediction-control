@@ -1,0 +1,37 @@
+{
+  "recorded_utc": "2026-12-19T15:57:21.829454+00:00",
+  "passed": true,
+  "UNFROZEN": true,
+  "synthetic_only": true,
+  "no_neural_calls": true,
+  "no_model_loaded": true,
+  "no_provider_or_allocation": true,
+  "positive_and_negative_complete_archives_verified": [
+    {
+      "positive_contract": true,
+      "status": "SIGNATURE_SUPPORTED",
+      "generations": 4608,
+      "numeric_rows": 1008,
+      "model_calls": 3184,
+      "full_archive_sha256": "2756b3113b6e0ea4c530cf195a50fa1b20e3c7a9d5dcffbed669327dbdeb8a47"
+    },
+    {
+      "positive_contract": false,
+      "status": "SIGNATURE_NOT_SUPPORTED",
+      "generations": 4608,
+      "numeric_rows": 1008,
+      "model_calls": 3184,
+      "full_archive_sha256": "2285178cd5ad10bdb87f97b02068029dfa6bb79dee2fb5a5965218085523ae93"
+    }
+  ],
+  "deep_corruptions_refused": [
+    "wrong_direction",
+    "single_coordinate_corruption",
+    "missing_norm_row",
+    "forged_norm",
+    "synthetic_as_production"
+  ],
+  "all_synthetic_temporary_files_regenerable": true,
+  "actual_neural_runtime_unvalidated": true,
+  "fixture_source_sha256": "75bbb0643a07cd6ccb479fc39a117addeed9e0d9fadb0ef9bde09a969780366f"
+}

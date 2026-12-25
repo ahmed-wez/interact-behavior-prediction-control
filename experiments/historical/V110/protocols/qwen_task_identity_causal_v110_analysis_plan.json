@@ -1,0 +1,104 @@
+{
+  "frozen": true,
+  "frozen_before_any_V110_neural_output": true,
+  "primary": "conjunctive_task_conditioning_signature",
+  "baseline_eligibility": "Zero WORLD errors both layouts; familiar OLD/NEW>=.90; query-first disagreement headroom>=.25 EACHtask. Ineligible baseline stops other interventions; no alternate parent/data.",
+  "primary_gates": "All146 conjunctive gates in exact qualifier AND independent auditor; no p-values or independent-case/model assumption.",
+  "effect": "All4 donoranswer/layout requested vectors, EACHtask: query-first disagreement>=.75, gain>=.25, requested-minus-opposite>=.25, advantage>=.125 vs EACH answer\u00b1/random2/task-conditioned calibrated head.",
+  "utility": "Requested vectors: WORLD zeroerrors both layouts; familiar OLD/NEW>=.90; query-first nondisagreement>=.90; previouslycorrect familiar/neutral retention>=.95. All17 conditions EOS>=.95 eachlayout.",
+  "complete_requirement": "All4608generations/all17conditions/all18numericstates/finalhashes. Any missing/failing prerequisite primaryUNEVALUABLE; complete negative remains valid negative.",
+  "donor_fit": "Only192donors, no recipient results; four truthanswer/layout pools matchedOLDNEW; no correctness-based selection. Literal request sign only.",
+  "established_control_limit": "Pooled residual contrast is NOT published causal-head function-vector. Mean task replacement is related task-vector/patch control. Full published FV benchmark remains missing.",
+  "outcome_interpretation": [
+    {
+      "outcome": "all primary gates pass",
+      "establishes": "Finite-panel answer-crossed task-conditioning causal signature at fixedsite19",
+      "rules_out": "Simple fixed-answer/random/calibrated-head accounts at declared margins",
+      "unresolved": "Semantic purity, independent training/context replication, prevention and published-FV superiority",
+      "next": "Independent seed and unfamiliar structures, then diagnosis-to-intervention validation"
+    },
+    {
+      "outcome": "donor-answer dependent or answercontrol equally effective",
+      "establishes": "Task-label contrast insufficiently distinguishes task identity from answer transfer",
+      "rules_out": "Strong answer-independent signature",
+      "unresolved": "Other sites/distributed representations",
+      "next": "Use crossed rawpatch/fact effects to diagnose contamination, not tune strength"
+    },
+    {
+      "outcome": "headcontrol or random/wrong-task comparable",
+      "establishes": "Output calibration/generic perturbation remains sufficient competing explanation",
+      "rules_out": "Selective causal signature",
+      "unresolved": "Task representation elsewhere",
+      "next": "Investigate decision computation with smallest controlled test"
+    },
+    {
+      "outcome": "mean replacement works but additive vectors fail",
+      "establishes": "Vector-difference transport insufficient at thissite; replacement may transfer larger contextual state",
+      "rules_out": "Simple universal additive task-vector account",
+      "unresolved": "Answer/context contamination in replacement",
+      "next": "Dissect recipient facts and task-conditioned replacement effects"
+    },
+    {
+      "outcome": "all selective interventions null",
+      "establishes": "This predeclaredsite19/vector intervention failed",
+      "rules_out": "This local candidate at fixednorm",
+      "unresolved": "Distributed/different-site task computation, availability of intended function",
+      "next": "No site sweep; compare causal-path alternatives and competence evidence"
+    },
+    {
+      "outcome": "utility loss/EOS failure",
+      "establishes": "Intervention is not selective under explicit utility constraints",
+      "rules_out": "Capability-preserving repair on panel",
+      "unresolved": "Specificity versus disruption",
+      "next": "Diagnose factual/termination damage rather than promote accuracy gain"
+    },
+    {
+      "outcome": "baseline ineligible",
+      "establishes": "Fixed parent does not qualify this causal test on newpanel",
+      "rules_out": "This run as selective repair evidence",
+      "unresolved": "Why competence/headroom differs",
+      "next": "Analyze baseline structure; no parent/data substitution or neural resume"
+    },
+    {
+      "outcome": "numerical/timeout/technical partial",
+      "establishes": "Technical incomplete study only",
+      "rules_out": "Any primary conclusion",
+      "unresolved": "Scientific hypotheses",
+      "next": "Preserve partial and first refusal, diagnose concrete defect before distinct followup"
+    }
+  ],
+  "budget": {
+    "numerical_calls": 828,
+    "donor_calls": 48,
+    "public_zero_calls": 4,
+    "pre_generation_calls": 880,
+    "generation_batches": 1152,
+    "min_total_calls": 2032,
+    "two_token_total_calls": 3184,
+    "max32_token_total_calls": 37744,
+    "ASSUMED_fullprefix_call_seconds": 0.14,
+    "ASSUMED_cached_call_seconds": 0.02,
+    "ASSUMED_mean_generated_tokens": 4,
+    "ASSUMED_load_parent_seconds": 60,
+    "ASSUMED_export_and_archive_prep_seconds": 90,
+    "ASSUMED_variation_reserve_seconds": 60,
+    "conditional_scientific_seconds": 563.6,
+    "raw_array_and_checkpoint_payload_bytes": 1209010408,
+    "full_uncompressed_cap_bytes": 2147483648,
+    "local_and_remote_reserve_bytes": 8589934592,
+    "measured_comparator": "V109 full-prefix proxy .1336167s/call; V102 paired 4128generations+96updates 404.351s",
+    "estimate_NOT_measured_runtime": true,
+    "timeout_risk_retained": true,
+    "no_clock_reset_or_partial_resume": true
+  },
+  "independent_audit": "Complete independent truth/control/gate/numeric/call/patch/hash audit; partial path alwaysUNEVALUABLE",
+  "claims_excluded": [
+    "prevention during learning",
+    "new capability acquisition",
+    "independent model replication",
+    "general predictor",
+    "semantic purity proof",
+    "major novel contribution"
+  ],
+  "earlier_failed_verdicts_unchanged": true
+}

@@ -1,0 +1,29 @@
+{
+  "recorded_utc": "2026-12-10T16:06:45.810912+00:00",
+  "passed": true,
+  "UNFROZEN": true,
+  "all_refusals": [
+    "outside_root",
+    "exclusive_existing",
+    "aggregate_cap",
+    "nonfinite_JSON",
+    "same_global_deadline",
+    "incomplete_NPY_stream",
+    "wrong_full_archive_hash",
+    "archive_traversal"
+  ],
+  "all96_full_vocabulary_synthetic_rows_verified": true,
+  "synthetic_uncompressed_array_bytes": 58343424,
+  "compressed_fixture_bytes": 283945,
+  "zero_large_array_extraction": true,
+  "failure_record_headroom_works": true,
+  "no_neural_backend_or_provider_work": true,
+  "source_sha256": {
+    "src/proper_axis_storage_v105.py": "5da802ec76fea85ed54daf088fc277c08a6363a171c4b7b147eccf76a741a229",
+    "tools/proper_axis_zip_evidence_v105.py": "e16cddccde3ca211e23bb49c21800dfe07039518aa9113f10ce96a8734c34b57",
+    "tools/check_proper_axis_storage_v105.py": "3e0223ac117484d739d3c1c828bd33a2d91dd52b5f5fe20ae20f17478cb99f7a",
+    "tools/analyze_proper_axis_interaction_v105.py": "229587c90e6ecd9df365f7f0891779938256e8f0f8571299135d6dbb73c8ae8e",
+    "src/proper_axis_qualification_v105.py": "103a72249edb6971c4354349e3a687d51df7de296dd36e40378e4b97c48bc3e4",
+    "experiments/qwen_proper_axis_interaction_v105.py": "09e131c4440b7ae527981bc3b46ad4c9f539cef02a381d39d9464035be56d91f"
+  }
+}

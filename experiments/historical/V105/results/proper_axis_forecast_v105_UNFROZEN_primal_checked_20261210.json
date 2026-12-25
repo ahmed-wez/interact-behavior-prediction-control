@@ -1,0 +1,52 @@
+{
+  "recorded_utc": "2026-12-10T15:29:23.014878+00:00",
+  "passed": true,
+  "source_sha256": "b52f098b8df6a56dffcc43dc79d6dc3adb6b1719a58df87ce1980eaea2265460",
+  "checker_sha256": "bad404b5dbdcd26a7120b144e992cf54c339fe0473114a473725f96741a7387c",
+  "all28_monomials_five_methods_checked": true,
+  "exact_polynomial_cells": {
+    "additive": 13,
+    "receiver_A": 13,
+    "receiver_B": 13,
+    "symmetric": 14,
+    "cubic": 16
+  },
+  "all384_integer_cubics_exact": true,
+  "whole_answer_EOS_and_sparse_math_reconstruction": true,
+  "exact_cache_reuse": true,
+  "refusals": [
+    "mixed_state",
+    "unregistered_scale",
+    "duplicate_prefix",
+    "invalid_token",
+    "memory_budget",
+    "nonfinite_value",
+    "JVP_primal_mismatch"
+  ],
+  "quartic_blindspot_retained": [
+    {
+      "sign": -1,
+      "forecasts": {
+        "additive": 0,
+        "receiver_A": 0,
+        "receiver_B": 0,
+        "symmetric": 0,
+        "cubic": 0
+      },
+      "actual_argmax": 1
+    },
+    {
+      "sign": 1,
+      "forecasts": {
+        "additive": 0,
+        "receiver_A": 0,
+        "receiver_B": 0,
+        "symmetric": 0,
+        "cubic": 0
+      },
+      "actual_argmax": 0
+    }
+  ],
+  "no_neural_execution_validation_or_novel_math_claim": true,
+  "limitations": "Component checks only. No neural oracle, functional diversity qualification, runtime budget validation, neural forecast or independent learning confirmation has occurred."
+}

@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.secrets/
+.env
+*.pt
+*.pth
+*.safetensors
+*.npz
+*.npy
+pilot_results.zip
+native_records.zip
+results/reproduced_summary.json

@@ -1,0 +1,17 @@
+{
+  "recorded_utc": "2026-12-19T15:56:55.716698+00:00",
+  "passed": true,
+  "UNFROZEN": true,
+  "pure_parser_fixtures_only": true,
+  "no_neural_calls": true,
+  "refused": [
+    "traversal",
+    "absolute",
+    "backslash",
+    "drive",
+    "symlink",
+    "huge_NPY_header_before_allocation"
+  ],
+  "large_shape_not_allocated": true,
+  "auditor_source_sha256": "1cfe97e46ca3c4b1067ed7cd02546c52f2c837953c52c84b82c5079af3a97f3a"
+}

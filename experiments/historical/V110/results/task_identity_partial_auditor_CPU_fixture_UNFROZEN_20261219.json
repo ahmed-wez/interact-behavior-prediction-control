@@ -1,0 +1,21 @@
+{
+  "recorded_utc": "2026-12-19T16:10:56.381918+00:00",
+  "passed": true,
+  "synthetic_only": true,
+  "no_neural_or_provider_calls": true,
+  "cases": [
+    {
+      "case": "baseline_only",
+      "records": 512,
+      "primary": "UNEVALUABLE",
+      "final_hash_missing": true
+    },
+    {
+      "case": "hard_timeout_missing_execution",
+      "records": 512,
+      "primary": "UNEVALUABLE"
+    }
+  ],
+  "missing_parent_final_and_execution_NOT_imputed": true,
+  "source_sha256": "e1872084c582ac139cdbc2006bf4d54209f18d9e19b5893f12987aa3d26b8b54"
+}

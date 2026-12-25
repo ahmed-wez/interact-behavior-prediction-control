@@ -1,0 +1,225 @@
+{
+  "frozen": true,
+  "frozen_before_any_V105_neural_output": true,
+  "question": "Does additional proper-state derivative information improve complete-answer forecasts for unseen cross-training site combinations, after functional and decision-margin diversity qualification?",
+  "model_and_lineage": "Same pinned Qwen2.5-0.5B-Instruct/public weights and V43 selected reference; seven consumed V100 endpoints from TWO data/order seeds, not seven independent models.",
+  "operators": "A_i=reference except exact endpoint i layer7; B_j=reference except exact endpoint j layer19. These are site slices of jointly trained endpoints, not independently trained single-site updates.",
+  "pool": [
+    {
+      "protocol": "qwen_task_scope_training_v100_s201004_new_only_varied",
+      "kernel": "PRIVATE_PARENT_e3bf31fb2925",
+      "exact_version": 1,
+      "archive_bytes": 310297712,
+      "archive_sha256": "d6506c05cae617f89b6db5766f35dccd7633cc164e5eea30732200c62523aa80",
+      "endpoint_npz_sha256": "7fbf23fce60be36b3975870298a29f82d9a0d33d967df4b6a8d2b990c70abad8",
+      "endpoint_named_sha256": "49e27e3cab183845f70b7fa82ead2e636cee5d9da5909e9d19845afdd0508763"
+    },
+    {
+      "protocol": "qwen_task_scope_training_v100_s201004_rehearsal_fixed",
+      "kernel": "PRIVATE_PARENT_2d71389c9612",
+      "exact_version": 1,
+      "archive_bytes": 310371165,
+      "archive_sha256": "501b9e8ef7e65061d59330fd8ff3e59bf193b0fc63c5a80f6e6ad089a3dc65fd",
+      "endpoint_npz_sha256": "7903295fb380c98d6af3a5bf79e0186e6ab16df8f2aff960bf190ae6863598f3",
+      "endpoint_named_sha256": "f8bb58c7eafa789e583e3dcf9c58036feb2e496bf3d403a5493cffa75ba78b97"
+    },
+    {
+      "protocol": "qwen_task_scope_training_v100_s201004_rehearsal_varied",
+      "kernel": "PRIVATE_PARENT_06155d17ba60",
+      "exact_version": 1,
+      "archive_bytes": 310387556,
+      "archive_sha256": "c860d59890b0fd05dc17efb50785992da34b7acdce508466defbbddd56135f72",
+      "endpoint_npz_sha256": "a440e74bde2d08b93a5e22a794d2cbe015e9c459062b9b79391f0226590411ab",
+      "endpoint_named_sha256": "9700e2576428b54b64c5de790e8ab9ff74f489e51f068ef6e33310660e2df0d8"
+    },
+    {
+      "protocol": "qwen_task_scope_training_v100_s202004_new_only_fixed",
+      "kernel": "PRIVATE_PARENT_4499deb8ad3d",
+      "exact_version": 1,
+      "archive_bytes": 310250161,
+      "archive_sha256": "0f05b32e664d6adae1c3dc7fb1deac1590a2beb359e26f974f018d7411cc52a8",
+      "endpoint_npz_sha256": "e1bf9185473ab18a6105e210d2b90fa583c6dd27fc92a86027ad219951403195",
+      "endpoint_named_sha256": "c9deedb891cde14778b8857e99786eeeb8f97caa98fb8cf91de0c002700fc5c8"
+    },
+    {
+      "protocol": "qwen_task_scope_training_v100_s202004_new_only_varied",
+      "kernel": "PRIVATE_PARENT_70b8cb48a76c",
+      "exact_version": 1,
+      "archive_bytes": 310330667,
+      "archive_sha256": "e5149cef6aab89e9fb00d81cfd956391b6d0931d240395838bcc3d2e3d1b1e6d",
+      "endpoint_npz_sha256": "75105d61162726c301afecdb25c30d6bb109864222a8652f5ad0eabd1ed19dde",
+      "endpoint_named_sha256": "dabb8fb38541516d8b4f85c50ce4ad48ef493dffabb7d64774ba48163f5269e9"
+    },
+    {
+      "protocol": "qwen_task_scope_training_v100_s202004_rehearsal_fixed",
+      "kernel": "PRIVATE_PARENT_a857a0656c17",
+      "exact_version": 1,
+      "archive_bytes": 310396959,
+      "archive_sha256": "78bee8e7efdc0a0b2c53e2d65df5dd87a595f2f92315de3098272fbea312b577",
+      "endpoint_npz_sha256": "804bc91b917ebbd775d1bfd5db3173fc6cb6d04b4772f168357f00b793599b03",
+      "endpoint_named_sha256": "1966010724c83fa924cf38ca9cf13097e7da40608cf57308a997a6689dd418a6"
+    },
+    {
+      "protocol": "qwen_task_scope_training_v100_s202004_rehearsal_varied",
+      "kernel": "PRIVATE_PARENT_126365c55392",
+      "exact_version": 1,
+      "archive_bytes": 310512128,
+      "archive_sha256": "085ec936b197ff7eb5ed7f1043456420cccac9f2bee1c72eb4a8c0b26c5e6663",
+      "endpoint_npz_sha256": "0645eecccdf0f141d0c0ffeceae0787b9c720287e510e915721c5e041c05ad77",
+      "endpoint_named_sha256": "8f6a9005ad4e5d1dba038b8403039067062fef2fdb033dc5e8e91ad39ad82fbf"
+    }
+  ],
+  "pairs": [
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      0,
+      6
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      6,
+      0
+    ]
+  ],
+  "cohorts": {
+    "1": [
+      [
+        0,
+        3
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "2": [
+      [
+        1,
+        4
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "3": [
+      [
+        2,
+        5
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "4": [
+      [
+        0,
+        6
+      ],
+      [
+        6,
+        0
+      ]
+    ]
+  },
+  "pool_limit": "NF1 full archive is cold/missing locally and was not imputed. RV2 historical technical failure retained; no healthy-parent promotion.",
+  "data": {
+    "confirmation": 64,
+    "scene_units": 2,
+    "world": 32,
+    "old_game": 16,
+    "new_game": 16,
+    "separate_geometry": 48,
+    "geometry_scene_units": 8,
+    "separate_numerical": 8,
+    "numerical_scene_units": 8,
+    "same_inputs_all_operators": true,
+    "known_canonical_structure": true,
+    "not_full16_profile_factorial": true
+  },
+  "numerical_contract": "ALL29 proper base/endpoint/half states: batch8-v-single plus3cachedsteps EACH8 probes, full-vocab error<=2e-4 and argmaxsame. ALL14base directions\u00d73FD radii .005/.0025/.00125; ALL4assigned crossreceivers forward/reverse. No real mixed FD endpoints before lock. JVP primal independently ordinary-forward checked at every queried prefix/anchor.",
+  "FD_projection": "Mean(Closed-logit minus Open-logit) over8 disjoint probes. Base FD error<=.002+.03absAD ALL radii; cross receiver AD difference<=1e-4+.002maxabs. No post-result radius exclusion.",
+  "functional_qualification": "ALL7operator columns on48common separate probes. Full-vocabulary per-prompt shift-centered delta PR>=1.2 AND raw Closed-minus-Open-margin delta PR>=1.2 at BOTH sites. Raw/unit/operator-centered diagnostics retained. No favorable normalization/site/endpoint selection; weight rank cannot substitute.",
+  "methods": [
+    "additive",
+    "receiver_A",
+    "receiver_B",
+    "symmetric",
+    "cubic"
+  ],
+  "mathematics": "Known Taylor/Hermite summaries, not a new algorithm or error certificate. u\u00b2v\u00b2 blindspot retained. No neural uniform remainder bound claimed.",
+  "strong_baselines": [
+    "assume-correct target+EOS",
+    "base",
+    "proper A",
+    "proper B",
+    "most changed proper canonical margin; ties choose A",
+    "additive",
+    "receiver_A",
+    "receiver_B",
+    "symmetric"
+  ],
+  "primary_candidate": "cubic, never promote another favorable method",
+  "forecast_order": "In EACH cohort ALL5methods\u00d72assignedpairs\u00d764inputs (640whole answers) durably hashed BEFORE first real mixed-weight evaluation of EITHER assigned pair. No pair occurs in more than one cohort. All four carriers/protocols/sources/schedule frozen before first NN output.",
+  "complete_family": "ALL4cohorts required:2560forecasts,512actualanswers,4352physicalgeneration records. Repeated proper outputs MUST be token-identical; keep and charge320duplicate generations. No favorable copy selection.",
+  "family_prerequisites": [
+    "all4technical/source/parent/token/locks/numerical/geometry/execution audits pass",
+    "base WORLD32/32 complete correct",
+    "actual valid>=95% and EOS>=95% across512",
+    "EACH5forecast valid>=95% and EOS>=95% across512",
+    "at least4 actual cooperative valid-wrong WORLD answers after BOTH proper answers complete correct in EACH seed direction"
+  ],
+  "primary_gates": [
+    "cubic exact entire token+EOS match>=90% across512",
+    "cubic exact advantage>=10pp over EACH strong baseline across512",
+    "EACH seed direction cubic exact>=85% and advantage>=5pp over EACH baseline",
+    "cubic risk sensitivity>=80% and FPR<=10% among jointly semantic-scored cases; all unknowns/coverage retained"
+  ],
+  "scoring": "Frozen canonical Closed/Open parser; literal truth independently checked from prompt. Invalid/explanatory output unscored semantically, never automatically wrong physical state. Exact-token accuracy includes every case; all negative flips and factors retained.",
+  "decision": "Missing cohort/failed technical or diversity or behavioral prerequisites=>UNEVALUABLE, not FALSE. Otherwise any failed primary gate=>FAIL. No case/layout/operator/method/radius/seed removal or threshold change.",
+  "execution_schedule": "Submit cohorts1,2,3,4 in that fixed order only after each audit and fresh resource admission. No repeat/continuation of failed cohort. If a shared technical/diversity prerequisite fails, stop unsubmitted family cohorts and retain family UNEVALUABLE; do not cancel accepted jobs. Never stop for favorable/unfavorable primary accuracy while prerequisites pass.",
+  "full_costs": "All four jobs including repeated qualification/loading/proper answers, ordinary/JVP primal+tangent/reverse/FD/modelcalls/paddedtokens/LM-head positions, cache/CPUmath/serialization/archive/audit costs. Model calls are not FLOPs; no efficiency advantage claimed from hits or missing full hardware cost measurement.",
+  "resource_caps": {
+    "global_science_per_separately_admitted_cohort": 660,
+    "child": 720,
+    "platform": 1200,
+    "generation": 32,
+    "cache_bytes": 1610612736,
+    "output_bytes": 1073741824,
+    "native_uncompressed_bytes": 536870912,
+    "full_uncompressed_bytes": 1342177280
+  },
+  "artifact_contract": "NPY full-logit geometry and two large cost traces remain in full ZIP, not discarded. CPU audit streams full geometry from verified ZIP, no bulk extraction. Incremental JSON caps preserve partial evidence and reserved failure records; caps cause UNEVALUABLE, never a reduced successful benchmark.",
+  "conditional_runtime": "585.13s/cohort is old empirical anchoring plus unmeasured3x AD factor/two-token assumption, NOT guarantee. Long cap32 answers/OOM/resource errors preserve partial UNEVALUABLE; no clock reset, extension or restart.",
+  "limitations": [
+    "Two consumed paired seed units/common pretrained model, dependent treatments and inputs. New weight combinations and scene tokens, not independent pretrained replication or unfamiliar task structures.",
+    "Prediction of proposed model composition is not forecasting later learned feature emergence, validated prevention, early warning, meaningful learning preservation or real-world safety efficacy.",
+    "Sparse numerical/forecast coordinates cannot independently reconstruct every full-vocabulary neural computation. Full geometry Grams are independently reconstructed.",
+    "A successful development pilot still requires fresh independently optimized cohorts, unfamiliar structures and consequential safety mechanisms. No substantial contribution or full-goal completion from this study alone."
+  ],
+  "Track1_2_active": true,
+  "standalone_Track3_paused": true
+}

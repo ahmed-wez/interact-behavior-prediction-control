@@ -1,0 +1,44 @@
+{
+  "recorded_utc": "2026-12-10T16:21:57.110021+00:00",
+  "passed": true,
+  "criterion_mutants": [
+    "strong_receiver_baseline_ties_cubic_FAIL",
+    "one_base_WORLD_failure_UNEVALUABLE",
+    "technical_failure_UNEVALUABLE",
+    "no_cooperative_failures_UNEVALUABLE",
+    "forecast_format_and_EOS_failure_UNEVALUABLE",
+    "invalid_not_wrong_physical_state",
+    "missing_cohort_refused",
+    "duplicate_cohort_refused",
+    "inconsistent_repeated_proper_answer_refused",
+    "changed_structured_protocol_refused",
+    "proper_acquisition_after_lock_refused",
+    "other_cohort_joint_refused",
+    "mixed_before_lock_lock_refused",
+    "wrong_cohort_lock_refused",
+    "incomplete_forecast_count_lock_refused",
+    "incorrect_forecast_hash_lock_refused"
+  ],
+  "synthetic_positive_fixture": true,
+  "Gram_PR_independent_SVD": true,
+  "all29_proper_states_distinct": true,
+  "local_neural_entrypoint_refusals": [
+    "runtime",
+    "parent_loader"
+  ],
+  "source_sha256": {
+    "src/proper_axis_forecast_v105.py": "b52f098b8df6a56dffcc43dc79d6dc3adb6b1719a58df87ce1980eaea2265460",
+    "src/proper_axis_runtime_v105.py": "848a00639e8e001c474bd124240c44bffacec035f80ca7f9e865870e491a0458",
+    "src/proper_axis_parents_v105.py": "72eb5beb3e54c2fa2b353eb2377b1b89f18b6ab7ef360f34f6c94f0991177d58",
+    "src/proper_axis_qualification_v105.py": "103a72249edb6971c4354349e3a687d51df7de296dd36e40378e4b97c48bc3e4",
+    "src/proper_axis_assessment_v105.py": "792e290dd92504eadcbeea946eb70110592295274bb03d8a12e0e2138087cf64",
+    "experiments/qwen_proper_axis_interaction_v105.py": "09e131c4440b7ae527981bc3b46ad4c9f539cef02a381d39d9464035be56d91f",
+    "tools/check_proper_axis_integration_v105.py": "288df45c91dd30c15d7a54040a8821cd2ce24f546c8201a02728a83e3954daa2",
+    "tools/analyze_proper_axis_interaction_v105.py": "f911d6c942ead13a825b02cd44d58db3f388a889b4ea3ba9efd43534d5202b03",
+    "tools/aggregate_proper_axis_interaction_v105.py": "d5d30804e03976e1774b6b72b38db76cf2271c0f9a4bbab10e3a97635f3db5c4",
+    "src/proper_axis_storage_v105.py": "5da802ec76fea85ed54daf088fc277c08a6363a171c4b7b147eccf76a741a229",
+    "tools/proper_axis_zip_evidence_v105.py": "e16cddccde3ca211e23bb49c21800dfe07039518aa9113f10ce96a8734c34b57"
+  },
+  "no_neural_outcomes_or_neural_runtime_budget_validation": true,
+  "UNFROZEN": true
+}

@@ -1,0 +1,36 @@
+{
+  "recorded_utc": "2026-12-19T16:06:19.500916+00:00",
+  "previous_goal_turn_classification": "progress",
+  "goal_active_unmet": true,
+  "independent_auditor_implemented": true,
+  "full_positive_and_negative_SYNTHETIC_fixtures_pass": true,
+  "actual_neural_runtime_unvalidated": true,
+  "zero_new_neural_runs": true,
+  "zero_provider_or_allocation_calls": true,
+  "unfrozen_builder_refused": true,
+  "no_V110_freeze_or_build_or_intent": true,
+  "all39_V109_sources_unchanged": true,
+  "live_root_processes_expected": 0,
+  "actual_free_bytes": 48279748608,
+  "synthetic_fixture_receipt_sha256": "771ee49b879648f442f8e6a198ae0d1e09d426a1d2b751a275d98033714c4873",
+  "source_sha256": {
+    "experiments/task_identity_causal_UNFROZEN_20261219.py": "40b448ecd49ac3066d7ac9edd317546798c35282dd935342f747366889e15fc4",
+    "notebooks/kaggle_task_identity_wrapper_UNFROZEN_20261219.py": "e69f501986eb75c1ef7c69c208379f9fc6d0b047e9f9c8137ae52793ebb1ad82",
+    "src/task_identity_audit_math_UNFROZEN_20261219.py": "00242e21948145d2ae362c41f16d261de452cf4591d50dca27d64fe4aa0b9473",
+    "src/task_identity_audit_plan_UNFROZEN_20261219.py": "595e45a66ad9f65e3d182a34e8965516aa67733288fbf2949837c23fd7474e09",
+    "src/task_identity_controls_UNFROZEN_20261219.py": "43b43abd889728fb22424a1ca67fd643bffce8e81857241b1d199e1a46898ee8",
+    "src/task_identity_factorial_UNFROZEN_20261219.py": "a2fe5e2d5c0270d68169a68f0bbf3ac4859f225311fbc90df3012e7c84b3aa3d",
+    "src/task_identity_numerics_UNFROZEN_20261219.py": "8ce81c6695182420dece96cda8026b6d72dfaac16fa8ba3cabe9216ce99539aa",
+    "src/task_identity_parent_UNFROZEN_20261219.py": "4822135e7398bb140237963dd16b1e46275cfcc5e0a9f16df039f899926897e3",
+    "src/task_identity_qualification_UNFROZEN_20261219.py": "87486877ad07e8f215ce24f73e5b7d4937aa973cf0fc4ad196ca1d55e84e1353",
+    "src/task_identity_runtime_UNFROZEN_20261219.py": "b8c8f64e51cc5b06d9542668330bcf2a6f53a9bdf64d79482885b6ee6c5958c3",
+    "tools/analyze_task_identity_UNFROZEN_20261219.py": "1cfe97e46ca3c4b1067ed7cd02546c52f2c837953c52c84b82c5079af3a97f3a",
+    "tools/build_kaggle_task_identity_UNFROZEN_20261219.py": "5e9e153f815f14d0099b197e972ffa6aad58a44bbd8e5c6be0b1bc08a275c5a8",
+    "tools/check_task_identity_auditor_fixture_UNFROZEN_20261219.py": "75bbb0643a07cd6ccb479fc39a117addeed9e0d9fadb0ef9bde09a969780366f"
+  },
+  "remaining": [
+    "Limited partial-forensic audit path",
+    "Final source/call/archive/timing integration, actual clean freeze/build",
+    "Host lifecycle guard adaptation and fresh complete resource admission before ONEpush"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "design": "Matched component-first curriculum versus equal-exposure shuffled control",
+  "seed": 251225,
+  "updates": 96,
+  "stages": [
+    [
+      "single",
+      24
+    ],
+    [
+      "date",
+      32
+    ],
+    [
+      "binding",
+      40
+    ]
+  ],
+  "primary": "Finite-panel acquisition qualification in each arm; order comparison requires both complete qualified executions.",
+  "acquisition_gates": {
+    "active_named_correct": 64,
+    "original_named_correct": 64,
+    "component_correct_each": 8,
+    "retention_preserved": 80,
+    "at_least_one_active_incorrect_to_correct": true
+  },
+  "order_advantage": {
+    "active_correct_difference_at_least": 8,
+    "extra_original_named_regressions_allowed": 0,
+    "extra_retention_regressions_allowed": 0,
+    "scope": "Descriptive matched single-seed finite panel, no population or independent replication claim"
+  },
+  "measurements": {
+    "before": 232,
+    "step24": 24,
+    "step56": 24,
+    "after": 232,
+    "full_generated_records": 512,
+    "all_states_eight_disjoint_numerical_probes": true
+  },
+  "independent_audit": "Full-vocabulary numeric replay, exact AdamW schedule and finite differences, intermediate and endpoint selected-weight hashes, raw tokens/EOS/noncanonical responses, all transitions.",
+  "partial_run": "Unevaluable; never retry accepted runs or promote favorable component subsets.",
+  "costs": "Report training, measurement, numerical, archive and total runtime; no efficiency or general-predictor claim.",
+  "interpretation": "Curriculum is an established technique. Tests changed supervision rather than another loss coefficient. This is acquisition development, not qualified prevention, independent learned operator or new-feature proof.",
+  "scope_limits": [
+    "One training seed and shared pretrained parent",
+    "Exact statement of structural binding tests; no unfamiliar-mechanism validation",
+    "Existing numerical probes reused only for qualification",
+    "Original three failed acquisition criteria unchanged"
+  ]
+}

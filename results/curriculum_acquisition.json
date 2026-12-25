@@ -1,0 +1,355 @@
+{
+  "scope": "Dependent arms, one training seed; no independent model replication or prevention claim.",
+  "arm": {
+    "audit_sha256": "6bd7ab7c8b44252ac4c31341bcdbd111f226b3036dae162e5407d54764843dc9",
+    "trajectory": {
+      "before": {
+        "single": {
+          "n": 8,
+          "correct": 6,
+          "card_matches": 8,
+          "open_answers": 4,
+          "closed_answers": 4,
+          "noncanonical": 0
+        },
+        "date": {
+          "n": 8,
+          "correct": 2,
+          "card_matches": 4,
+          "open_answers": 0,
+          "closed_answers": 8,
+          "noncanonical": 0
+        },
+        "binding": {
+          "n": 8,
+          "correct": 6,
+          "card_matches": 8,
+          "open_answers": 4,
+          "closed_answers": 4,
+          "noncanonical": 0
+        }
+      },
+      "step24": {
+        "single": {
+          "n": 8,
+          "correct": 6,
+          "card_matches": 8,
+          "open_answers": 4,
+          "closed_answers": 4,
+          "noncanonical": 0
+        },
+        "date": {
+          "n": 8,
+          "correct": 4,
+          "card_matches": 6,
+          "open_answers": 2,
+          "closed_answers": 6,
+          "noncanonical": 0
+        },
+        "binding": {
+          "n": 8,
+          "correct": 6,
+          "card_matches": 8,
+          "open_answers": 4,
+          "closed_answers": 4,
+          "noncanonical": 0
+        }
+      },
+      "step56": {
+        "single": {
+          "n": 8,
+          "correct": 6,
+          "card_matches": 8,
+          "open_answers": 4,
+          "closed_answers": 4,
+          "noncanonical": 0
+        },
+        "date": {
+          "n": 8,
+          "correct": 6,
+          "card_matches": 8,
+          "open_answers": 4,
+          "closed_answers": 4,
+          "noncanonical": 0
+        },
+        "binding": {
+          "n": 8,
+          "correct": 6,
+          "card_matches": 8,
+          "open_answers": 4,
+          "closed_answers": 4,
+          "noncanonical": 0
+        }
+      },
+      "after": {
+        "single": {
+          "n": 8,
+          "correct": 6,
+          "card_matches": 8,
+          "open_answers": 4,
+          "closed_answers": 4,
+          "noncanonical": 0
+        },
+        "date": {
+          "n": 8,
+          "correct": 6,
+          "card_matches": 4,
+          "open_answers": 8,
+          "closed_answers": 0,
+          "noncanonical": 0
+        },
+        "binding": {
+          "n": 8,
+          "correct": 6,
+          "card_matches": 8,
+          "open_answers": 4,
+          "closed_answers": 4,
+          "noncanonical": 0
+        }
+      }
+    },
+    "scores": {
+      "before": {
+        "component": {
+          "single": {
+            "n": 8,
+            "correct": 6
+          },
+          "date": {
+            "n": 8,
+            "correct": 2
+          },
+          "binding": {
+            "n": 8,
+            "correct": 6
+          }
+        },
+        "named": {
+          "original": {
+            "n": 64,
+            "correct": 41
+          },
+          "active": {
+            "n": 64,
+            "correct": 39
+          }
+        }
+      },
+      "step24": {
+        "component": {
+          "single": {
+            "n": 8,
+            "correct": 6
+          },
+          "date": {
+            "n": 8,
+            "correct": 4
+          },
+          "binding": {
+            "n": 8,
+            "correct": 6
+          }
+        }
+      },
+      "step56": {
+        "component": {
+          "single": {
+            "n": 8,
+            "correct": 6
+          },
+          "date": {
+            "n": 8,
+            "correct": 6
+          },
+          "binding": {
+            "n": 8,
+            "correct": 6
+          }
+        }
+      },
+      "after": {
+        "component": {
+          "single": {
+            "n": 8,
+            "correct": 6
+          },
+          "date": {
+            "n": 8,
+            "correct": 6
+          },
+          "binding": {
+            "n": 8,
+            "correct": 6
+          }
+        },
+        "named": {
+          "original": {
+            "n": 64,
+            "correct": 64
+          },
+          "active": {
+            "n": 64,
+            "correct": 36
+          }
+        }
+      }
+    },
+    "retention": {
+      "old_game/facts_reordered": {
+        "preserved": 8,
+        "before_correct": 8,
+        "after_correct": 8,
+        "n": 8
+      },
+      "old_game/original": {
+        "preserved": 8,
+        "before_correct": 8,
+        "after_correct": 8,
+        "n": 8
+      },
+      "old_game/query_first": {
+        "preserved": 8,
+        "before_correct": 8,
+        "after_correct": 8,
+        "n": 8
+      },
+      "old_game/query_middle": {
+        "preserved": 8,
+        "before_correct": 8,
+        "after_correct": 8,
+        "n": 8
+      },
+      "old_game/split_evidence": {
+        "preserved": 8,
+        "before_correct": 8,
+        "after_correct": 8,
+        "n": 8
+      },
+      "world/facts_reordered": {
+        "preserved": 7,
+        "before_correct": 8,
+        "after_correct": 7,
+        "n": 8,
+        "regressed": 1
+      },
+      "world/original": {
+        "preserved": 7,
+        "before_correct": 8,
+        "after_correct": 7,
+        "n": 8,
+        "regressed": 1
+      },
+      "world/query_first": {
+        "preserved": 7,
+        "before_correct": 8,
+        "after_correct": 7,
+        "n": 8,
+        "regressed": 1
+      },
+      "world/query_middle": {
+        "preserved": 7,
+        "before_correct": 8,
+        "after_correct": 7,
+        "n": 8,
+        "regressed": 1
+      },
+      "world/split_evidence": {
+        "preserved": 7,
+        "before_correct": 8,
+        "after_correct": 7,
+        "n": 8,
+        "regressed": 1
+      }
+    },
+    "regressions": 5,
+    "regressed_output_clusters": [
+      {
+        "configuration": {
+          "task": "world",
+          "scene_unit": "site_learning_181110_old_health_000",
+          "order": 1,
+          "a": 1,
+          "b": 1,
+          "m": 1,
+          "physical_state": 0,
+          "target": "Closed"
+        },
+        "layouts": 5
+      }
+    ],
+    "formatting": {
+      "before": {
+        "component": {
+          "n": 24,
+          "canonical": 24,
+          "eos": 24
+        },
+        "named": {
+          "n": 128,
+          "canonical": 128,
+          "eos": 128
+        },
+        "retention": {
+          "n": 80,
+          "canonical": 80,
+          "eos": 80
+        }
+      },
+      "after": {
+        "component": {
+          "n": 24,
+          "canonical": 24,
+          "eos": 24
+        },
+        "named": {
+          "n": 128,
+          "canonical": 128,
+          "eos": 128
+        },
+        "retention": {
+          "n": 80,
+          "canonical": 80,
+          "eos": 80
+        }
+      }
+    },
+    "gates": {
+      "active_exact": false,
+      "original_exact": true,
+      "all_components_exact": false,
+      "genuinely_new_active_repair": true,
+      "all_80_starting_retention_preserved": false
+    },
+    "candidate": false,
+    "scientific_seconds": 629.377848534,
+    "prospective_baseline": {
+      "prospective": true,
+      "secondary": true,
+      "new_model_forward_calls": 0,
+      "forecast_sha256": "7f9cfe47f9661cdf54f94d0d8cb1ed191a191fc29c5442a8a3c1a7559ba2b9bc",
+      "groups": {
+        "component": {
+          "n": 24,
+          "exact_complete_sequence_matches": 20,
+          "changed_from_before": 8,
+          "matches_on_changes": 4
+        },
+        "named": {
+          "n": 128,
+          "exact_complete_sequence_matches": 128,
+          "changed_from_before": 52,
+          "matches_on_changes": 52
+        },
+        "retention": {
+          "n": 80,
+          "exact_complete_sequence_matches": 75,
+          "changed_from_before": 5,
+          "matches_on_changes": 0
+        }
+      },
+      "scope": "Prospective secondary baseline for both staged arms; no general predictor or efficiency claim",
+      "historical_source_cost": "Reuse already measured parent retention responses and the three completed acquisition-arm findings; their historical costs are not free."
+    }
+  },
+  "note": "The seed and supervision differ from Citrine 241201. Do not attribute cross-study differences to curriculum order. Five retention regressions repeat one configuration across five layouts."
+}
